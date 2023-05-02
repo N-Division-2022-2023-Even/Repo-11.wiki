@@ -10,7 +10,7 @@
 
 
 
-## 3.2 Concept Generation
+# 3.2 Concept Generation
 
   ## 3.2.1 Concept 1
     
