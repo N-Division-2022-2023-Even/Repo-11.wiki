@@ -12,9 +12,10 @@
 ![49bafb71-8aad-45ac-b7d1-a2b7ab14e9d7](https://user-images.githubusercontent.com/131576061/235698218-9b6a7b43-42ca-4e99-be75-70595c7e310a.png)
 
 # 2.3 Function Clustering
-![3e85c053-81a6-4cdf-bfd0-e8afd3957a0f](https://user-images.githubusercontent.com/131576061/235698448-ec502a7f-edd1-48b3-afdb-a6733afd1e42.png)
+![image](https://user-images.githubusercontent.com/131576061/235718488-b3faa1f9-9a5b-4dce-ba14-3a74e2fe23a2.png)
+
 
 # 2.4 Sub-Systems Identified
 ## 1.Accepting Unit
 ## 2.Unlocking unit
-## 3.locking Unit
+## 3.Locking Unit
