@@ -14,6 +14,7 @@
 
   ## 3.2.1 Concept 1
     
+![image](https://user-images.githubusercontent.com/130430274/235717346-a252ef09-b07a-48ad-9013-b2013e01dd6f.png)
 
 
   ## 3.2.2 Concept 2
