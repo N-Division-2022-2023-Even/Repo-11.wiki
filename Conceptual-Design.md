@@ -16,12 +16,12 @@
     
 
 
-  ## 3.2.2 concept 2
+  ## 3.2.2 Concept 2
 
 
 
- ## 3.2.3 concept 3
+ ## 3.2.3 Concept 3
 
 
- ## 3.2.4 concept 4
+ ## 3.2.4 Concept 4
 
