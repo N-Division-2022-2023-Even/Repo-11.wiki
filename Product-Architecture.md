@@ -14,7 +14,7 @@
 # 2.3 Function Clustering
 ![3e85c053-81a6-4cdf-bfd0-e8afd3957a0f](https://user-images.githubusercontent.com/131576061/235698448-ec502a7f-edd1-48b3-afdb-a6733afd1e42.png)
 
-# 2.4 Sub-Systems identified
+# 2.4 Sub-Systems Identified
 ## 1.Accepting Unit
 ## 2.Unsealing Unit
 ## 3.Sealing Unit
