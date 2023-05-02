@@ -16,5 +16,5 @@
 
 # 2.4 Sub-Systems Identified
 ## 1.Accepting Unit
-## 2.Unsealing Unit
-## 3.Sealing Unit
+## 2.Unlocking unit
+## 3.locking Unit
