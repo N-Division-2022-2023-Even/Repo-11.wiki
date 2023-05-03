@@ -1,4 +1,18 @@
-# 3.1 Establishing Means-Morphological Chart
+# 4.1 Establishing Functions
+|Sl.No.|Functions from users perspective|Functions from designers perspective|
+|------|------------|----------|
+|1|Provision to lock and unlock the door|Sense the people standing at door|
+|2|Working of machine should be convenient|Give notifications for various purpose like input of data, completion or failure of task|
+|3|Easy to operate|Validate the input given by users|
+|4||Open and close the door|
+|5||Indication of ongoing processes|
+|6||Safety provided and durability of the door lock|
+
+# 4.2 Function Tree
+![49bafb71-8aad-45ac-b7d1-a2b7ab14e9d7](https://user-images.githubusercontent.com/131576061/235698218-9b6a7b43-42ca-4e99-be75-70595c7e310a.png)
+
+
+# 4.3 Establishing Means-Morphological Chart
 |Serial No.|Subfunctions|Means 1|Means 2|Means 3|Means 4|
 |----------|------------|-------|-------|-------|-------|
 |1|Sense the people at door|Beam sensor![e43ae930-a599-4a85-ab87-6330a1ec157c](https://user-images.githubusercontent.com/131576061/235674673-9b6e0a56-db36-4786-b0aa-1d9053365963.png)|Motion sensor![a8a13dce-90d9-4a6a-bdc5-85a01fcd3d88](https://user-images.githubusercontent.com/131576061/235674740-7cf7d694-b11a-4acb-b64e-aac0a9b641b6.png)|Pressure sensor![cefa8bd1-d8ed-4ec9-b7db-b04d9366797d](https://user-images.githubusercontent.com/131576061/235675709-cae44faf-92ba-4e31-876e-3266e5a8a0fe.png)|passive infrared movement sensors![07d1ef9c-2568-418a-b852-9aa07c0f74d5](https://user-images.githubusercontent.com/131576061/235674940-6e8efa29-d590-47f2-874d-997f779a40f4.png)|
@@ -10,18 +24,18 @@
 
 
 
-# 3.2 Concept Generation
+# 4.4 Concept Design
 
-  ## 3.2.1 Concept 1
+  ## 4.4.1 Design 1
     
 
 
-  ## 3.2.2 Concept 2
+  ## 4.4.2 Design 2
 
 
 
- ## 3.2.3 Concept 3
+ ## 4.4.3 Design 3
 
 
- ## 3.2.4 Concept 4
+ ## 4.4.4 Design 4
 
