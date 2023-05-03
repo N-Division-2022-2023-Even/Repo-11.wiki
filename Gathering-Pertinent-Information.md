@@ -9,5 +9,5 @@
 |6|Servo motor |control the position of motor when electrical signal is passed||
 |7|LCD screen| To display input and output||
 |8|LED bulb, Buzzer| Indicate the completion of process||
-|9||||
-|||||
+|9|Speakers and Apps| play the music when person enters inside the door||
+|10|Jumping wires| connect all the parts of locking mechanism ||
