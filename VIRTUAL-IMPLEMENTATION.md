@@ -40,12 +40,21 @@
 ***
 
 ***
+## FINAL FLOWCHART
+***
+
+
+
+
+***
 # BILL OF MATERIALS
-|SL.NO|COMPONENTS|MATERIALS USED|QUANTITY|SPECIFICATIONS|
-|-------|------|-------|------|------|
-|||||
-|||||
-|||||
+|SL.NO|COMPONENTS|MATERIALS USED|QUANTITY|SPECIFICATIONS|IMAGES|
+|-----|----------|--------------|--------|--------------|------|
+|1||||
+|2||||
+|3||||
+|4||||
+|5||||
 
 
 
